@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DinoMarket | Project Apex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">
+    <img src="images/projectapex.dark.png" alt="Project Apex Logo">
+    <span>PROJECT <b>APEX</b></span>
+  </a>
+
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="garage.html">Parking</a>
+    <a href="rules.html">Rules</a>
+    <a href="community.html">Community</a>
+    <a href="staff.html">Staff</a>
+    <a href="shop.html">Shop</a>
+    <a href="mutations.html">Mutations</a>
+    <a href="dinomarket.html">DinoMarket</a>
+    <a href="gambling.html">Gambling</a>
+    <a class="discord-link" href="https://discord.gg/KMw4yFjb" target="_blank">Discord</a>
+  </nav>
+</header>
+
+<main class="page">
+
+  <section class="market-game-hero market-compact-hero">
+    <div>
+      <p class="eyebrow">Player Economy</p>
+      <h1>DinoMarket</h1>
+      <p class="intro">Browse player listings first, buy with Terratokens, and later sell dinos directly from storage.</p>
+    </div>
+
+    <div class="wallet-panel">
+      <div class="wallet-item">
+        <span>🪙</span>
+        <div>
+          <small>Market Currency</small>
+          <strong>Terratokens</strong>
+        </div>
+      </div>
+
+      <div class="wallet-item rare-wallet">
+        <span>💎</span>
+        <div>
+          <small>Ultra Rare</small>
+          <strong>Terranuggets</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="market-toolbar">
+    <div class="market-search">
+      <label>Search Listings
+        <input placeholder="Search dino, seller, rarity...">
+      </label>
+    </div>
+
+    <div class="market-filter-pills" aria-label="Preview filters">
+      <span class="active-tab">All</span>
+      <span>Carnivores</span>
+      <span>Herbivores</span>
+      <span>Omnivores</span>
+      <span>Terranuggets</span>
+      <span>Available</span>
+    </div>
+  </section>
+
+  <section class="market-listings-first">
+
+    <div class="market-header-row">
+      <div>
+        <p class="eyebrow">Live Market Preview</p>
+        <h2>Available Listings</h2>
+      </div>
+      <button class="btn small-btn">Sell From Storage</button>
+    </div>
+
+    <div class="market-listing-grid">
+
+      <div class="market-card legendary-card">
+        <div class="listing-rarity">Legendary</div>
+        <div class="market-dino-icon">🦖</div>
+        <h3>Adult Rex</h3>
+        <p>Seller: YOGI</p>
+        <p>Growth: Adult • Status: Available</p>
+        <div class="listing-price rare-text">💎 2 Terranuggets</div>
+        <button class="btn small-btn">View Listing</button>
+      </div>
+
+      <div class="market-card epic-card">
+        <div class="listing-rarity">Epic</div>
+        <div class="market-dino-icon">🦕</div>
+        <h3>Triceratops</h3>
+        <p>Seller: NENA</p>
+        <p>Growth: Sub Adult • 4 Mutations</p>
+        <div class="listing-price">🪙 38,000 Terratokens</div>
+        <button class="btn small-btn">View Listing</button>
+      </div>
+
+      <div class="market-card rare-card">
+        <div class="listing-rarity">Rare</div>
+        <div class="market-dino-icon">🦖</div>
+        <h3>Ceratosaurus</h3>
+        <p>Seller: PlayerName</p>
+        <p>Growth: Adult • Status: Pending</p>
+        <div class="listing-price">🪙 19,500 Terratokens</div>
+        <button class="btn small-btn secondary">Pending</button>
+      </div>
+
+      <div class="market-card common-card">
+        <div class="listing-rarity">Common</div>
+        <div class="market-dino-icon">🏃</div>
+        <h3>Gallimimus</h3>
+        <p>Seller: DemoPlayer</p>
+        <p>Growth: Adult • 2 Mutations</p>
+        <div class="listing-price">🪙 9,000 Terratokens</div>
+        <button class="btn small-btn">View Listing</button>
+      </div>
+
+    </div>
+
+    <p class="small">Demo listings only. Future DinoMarket tools will use real storage, login, balances, staff review, and ownership transfers.</p>
+  </section>
+
+  <section class="sell-from-storage" id="sell">
+    <div class="sell-intro">
+      <p class="eyebrow">Seller Tools</p>
+      <h2>Sell a Dino From Storage</h2>
+      <p>Future version: players will select one of their stored dinos, set a Terratoken price, and submit the listing for review.</p>
+    </div>
+
+    <div class="seller-layout">
+      <aside class="storage-panel">
+        <p class="eyebrow">Your Storage</p>
+        <h2>Stored Dinos</h2>
+
+        <div class="storage-dino active-storage">
+          <strong>Adult Triceratops</strong>
+          <span>Herbivore • 4 Mutations</span>
+        </div>
+
+        <div class="storage-dino">
+          <strong>Ceratosaurus</strong>
+          <span>Carnivore • 3 Mutations</span>
+        </div>
+
+        <div class="storage-dino">
+          <strong>Gallimimus</strong>
+          <span>Omnivore • 2 Mutations</span>
+        </div>
+      </aside>
+
+      <form class="panel market-form">
+        <h2>Create Listing</h2>
+
+        <label>Selected Dino
+          <input placeholder="Example: Adult Triceratops">
+        </label>
+
+        <label>Asking Price
+          <input placeholder="Example: 45,000 Terratokens">
+        </label>
+
+        <label>Mutations / Notes
+          <textarea placeholder="Growth, mutations, colors, clean history..."></textarea>
+        </label>
+
+        <button class="btn">Preview Listing</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <h2>Project Apex</h2>
+    <p>The Isle Evrima community built for survival, chaos, and player-driven systems.</p>
+  </div>
+
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="rules.html">Rules</a>
+    <a href="shop.html">Shop</a>
+    <a href="dinomarket.html">DinoMarket</a>
+    <a href="staff.html">Staff</a>
+    <a href="https://discord.gg/KMw4yFjb" target="_blank">Discord</a>
+  </div>
+
+  <p class="footer-copy">© 2026 Project Apex. Built for survival.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

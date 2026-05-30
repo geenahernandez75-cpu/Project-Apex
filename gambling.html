@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gambling | Project Apex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">
+    <img src="images/projectapex.dark.png" alt="Project Apex Logo">
+    <span>PROJECT <b>APEX</b></span>
+  </a>
+
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="garage.html">Parking</a>
+    <a href="rules.html">Rules</a>
+    <a href="community.html">Community</a>
+    <a href="staff.html">Staff</a>
+    <a href="shop.html">Shop</a>
+    <a href="mutations.html">Mutations</a>
+    <a href="dinomarket.html">DinoMarket</a>
+    <a href="gambling.html">Gambling</a>
+    <a class="discord-link" href="https://discord.gg/KMw4yFjb" target="_blank">Discord</a>
+  </nav>
+</header>
+
+<main class="page gambling-page">
+
+  <section class="gambling-hero">
+    <div>
+      <p class="eyebrow">Terratoken Casino</p>
+      <h1>Gambling</h1>
+      <p class="intro">Test your luck in Apex Slots and Rock Paper Scissors. Wager Terratokens, climb the winner boards, and chase rare rewards.</p>
+    </div>
+
+    <div class="casino-wallet">
+      <div class="wallet-item">
+        <span>🪙</span>
+        <div>
+          <small>Your Balance</small>
+          <strong>12,450 TT</strong>
+        </div>
+      </div>
+
+      <div class="wallet-item rare-wallet">
+        <span>💎</span>
+        <div>
+          <small>Jackpot Reward</small>
+          <strong>Terranuggets</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="jackpot-banner">
+    <div>
+      <p class="eyebrow">Current Jackpot</p>
+      <h2>250,000 TT</h2>
+      <p>Current Pool: 250,000 TT • Next Draw: Coming Soon</p>
+    </div>
+    <button class="btn">Enter Jackpot</button>
+  </section>
+
+  <section class="casino-grid two-game-grid">
+
+    <div class="casino-card featured-casino">
+      <div class="casino-icon">🎰</div>
+      <p class="eyebrow">Slots</p>
+      <h2>Apex Slots</h2>
+      <p>Spin for Terratokens, bonus wins, and rare jackpot chances.</p>
+      <div class="casino-stats">
+        <span>Min Bet: 500 TT</span>
+        <span>Max Win: 50,000 TT</span>
+      </div>
+      <a class="btn small-btn" href="#apex-slots">Play Slots</a>
+    </div>
+
+    <div class="casino-card featured-casino">
+      <div class="casino-icon">✂️</div>
+      <p class="eyebrow">RPS</p>
+      <h2>Rock Paper Scissors</h2>
+      <p>Pick your move, place your Terratoken bet, and challenge the house.</p>
+      <div class="casino-stats">
+        <span>Min Bet: 250 TT</span>
+        <span>Bot Ready</span>
+      </div>
+      <a class="btn small-btn" href="#apex-rps">Play RPS</a>
+    </div>
+
+  </section>
+
+  <section id="apex-slots" class="slot-game-section">
+    <div class="slot-header">
+      <p class="eyebrow">Apex Slots</p>
+      <h2>Spin The Pack</h2>
+      <p>Preview slot system for wagering Terratokens and chasing jackpot rewards. Payouts scale with your wager.</p>
+    </div>
+
+    <div class="slot-machine-wrapper">
+
+      <div class="slot-machine">
+        <div class="slot-reel">🦖</div>
+        <div class="slot-reel">💎</div>
+        <div class="slot-reel">🦕</div>
+      </div>
+
+      <div class="slot-controls">
+        <label>Bet Amount
+          <input type="number" placeholder="500">
+        </label>
+
+        <button class="btn">Spin Slots</button>
+
+        <div class="slot-payouts">
+          <span>🦖 🦖 🦖 = 5,000 TT</span>
+          <span>💎 💎 💎 = 1 Terranugget</span>
+          <span>🦕 🦕 🦕 = Bonus Roll</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  
+  <section id="apex-rps" class="rps-game-section">
+    <div class="slot-header">
+      <p class="eyebrow">Rock Paper Scissors</p>
+      <h2>Apex RPS</h2>
+      <p>Preview RPS system for wagering Terratokens. Later this can connect to the Discord bot/backend.</p>
+    </div>
+
+    <div class="rps-game-wrapper">
+
+      <div class="rps-arena">
+        <div class="rps-choice-card">
+          <p class="eyebrow">Your Pick</p>
+          <div class="rps-big-icon" id="playerPick">?</div>
+        </div>
+
+        <div class="rps-vs">VS</div>
+
+        <div class="rps-choice-card">
+          <p class="eyebrow">House Pick</p>
+          <div class="rps-big-icon" id="housePick">?</div>
+        </div>
+      </div>
+
+      <div class="rps-controls">
+        <label>Bet Amount
+          <input type="number" id="rpsBet" placeholder="250">
+        </label>
+
+        <div class="rps-buttons">
+          <button class="btn rps-btn" type="button" data-choice="Rock">🪨 Rock</button>
+          <button class="btn rps-btn" type="button" data-choice="Paper">📄 Paper</button>
+          <button class="btn rps-btn" type="button" data-choice="Scissors">✂️ Scissors</button>
+        </div>
+
+        <div class="rps-result" id="rpsResult">
+          Place your bet and challenge the house.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="casino-bottom-grid">
+
+    <div class="panel recent-winners">
+      <p class="eyebrow">Recent Winners</p>
+      <h2>Winner Feed</h2>
+
+      <div class="winner-row">
+        <strong>YOGI</strong>
+        <span>Jackpot Win • 25,000 Terratokens</span>
+      </div>
+
+      <div class="winner-row">
+        <strong>NENA</strong>
+        <span>3 Win Streak • Apex RPS</span>
+      </div>
+
+      <div class="winner-row">
+        <strong>PlayerName</strong>
+        <span>Rare Triple Match • Apex Slots</span>
+      </div>
+
+      <div class="winner-row">
+        <strong>Toshimoon</strong>
+        <span>Doubled 5,000 TT • Apex RPS</span>
+      </div>
+
+      <div class="winner-row">
+        <strong>Twx_Slay</strong>
+        <span>Bonus Roll Winner • Apex Slots</span>
+      </div>
+    </div>
+
+    <div class="panel casino-rules">
+      <p class="eyebrow">Casino Rules</p>
+      <h2>Play Smart</h2>
+      <ul>
+        <li>Gambling uses Terratokens.</li>
+        <li>Terranuggets are ultra rare rewards.</li>
+        <li>Slots and RPS will require login and balance tracking once the bot/backend is connected.</li>
+        <li>Abuse, exploits, or spam may result in account action.</li>
+      </ul>
+    </div>
+
+  </section>
+
+
+  <section class="gambling-hotline">
+    <p class="eyebrow">Play Responsibly</p>
+    <h2>Need Help?</h2>
+    <p>
+      Gambling should stay fun. If you or someone you know may have a gambling problem,
+      call the National Problem Gambling Helpline:
+    </p>
+
+    <div class="hotline-box">
+      <strong>1-800-GAMBLER</strong>
+      <span>Available 24/7 • Confidential Support</span>
+    </div>
+  </section>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <h2>Project Apex</h2>
+    <p>The Isle Evrima community built for survival, chaos, and player-driven systems.</p>
+  </div>
+
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="rules.html">Rules</a>
+    <a href="shop.html">Shop</a>
+    <a href="dinomarket.html">DinoMarket</a>
+    <a href="staff.html">Staff</a>
+    <a href="https://discord.gg/KMw4yFjb" target="_blank">Discord</a>
+  </div>
+
+  <p class="footer-copy">© 2026 Project Apex. Built for survival.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

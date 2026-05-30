@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | Project Apex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">
+    <img src="images/projectapex.dark.png" alt="Project Apex Logo">
+    <span>PROJECT <b>APEX</b></span>
+  </a>
+
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="garage.html">Parking</a>
+    <a href="rules.html">Rules</a>
+    <a href="community.html">Community</a>
+    <a href="staff.html">Staff</a>
+    <a href="shop.html">Shop</a>
+    <a href="mutations.html">Mutations</a>
+    <a href="dinomarket.html">DinoMarket</a>
+    <a href="gambling.html">Gambling</a>
+    <a class="discord-link" href="https://discord.gg/KMw4yFjb" target="_blank">Discord</a>
+  </nav>
+</header>
+
+<main class="page shop-dashboard-page">
+
+  <section class="shop-dashboard-top">
+    <div>
+      <p class="eyebrow">Project Apex Store</p>
+      <h1>Dino Shop</h1>
+      <p class="intro">Dashboard-style shop preview for buying carnivores, herbivores, omnivores, and rare redeems.</p>
+    </div>
+
+    <div class="login-card">
+      <p>Guest Mode</p>
+      <button class="steam-btn">Sign in with Steam</button>
+    </div>
+  </section>
+
+  <section class="shop-balance-bar">
+    <div class="balance-pill">
+      <span>🪙</span>
+      <div>
+        <small>Terratokens</small>
+        <strong>12,450</strong>
+      </div>
+    </div>
+
+    <div class="balance-pill rare-balance">
+      <span>💎</span>
+      <div>
+        <small>Terranuggets</small>
+        <strong>4</strong>
+      </div>
+    </div>
+
+    <div class="balance-pill">
+      <span>🎟️</span>
+      <div>
+        <small>Shop Status</small>
+        <strong>Preview</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="shop-system-layout">
+
+    <aside class="shop-sidebar">
+      <h2>Filters</h2>
+
+      <label class="search-box">
+        Search Shop
+        <input placeholder="Search dinos, skins, bundles...">
+      </label>
+
+      <div class="filter-group">
+        <p>Categories</p>
+        <button class="filter-btn active-filter">All</button>
+        <button class="filter-btn">Carnivores</button>
+        <button class="filter-btn">Herbivores</button>
+        <button class="filter-btn">Omnivores</button>
+        <button class="filter-btn">Ultra Rare</button>
+      </div>
+
+      <div class="filter-group">
+        <p>Sort</p>
+        <button class="filter-btn">Recommended</button>
+        <button class="filter-btn">Price Low</button>
+        <button class="filter-btn">Price High</button>
+      </div>
+    </aside>
+
+    <section class="shop-content-panel">
+
+      <div class="shop-panel-header">
+        <div>
+          <p class="eyebrow">Featured Store</p>
+          <h2>Available Redeems</h2>
+        </div>
+
+        <div class="shop-count">18 Dinos</div>
+      </div>
+
+      <div class="shop-item-table">
+
+        <div class="shop-category-title">Carnivores</div>
+
+        <div class="shop-row epic-row" data-category="carnivore">
+          <div class="shop-thumb">🦖</div>
+          <div class="shop-info">
+            <strong>Allosaurus</strong>
+            <span>Epic • Carnivore</span>
+          </div>
+          <div class="shop-price">🪙 24,000 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Allosaurus&price=24%2C000%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row rare-row" data-category="carnivore">
+          <div class="shop-thumb">⚡</div>
+          <div class="shop-info">
+            <strong>Carnotaurus</strong>
+            <span>Rare • Carnivore</span>
+          </div>
+          <div class="shop-price">🪙 18,000 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Carnotaurus&price=18%2C000%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row rare-row" data-category="carnivore">
+          <div class="shop-thumb">🦖</div>
+          <div class="shop-info">
+            <strong>Ceratosaurus</strong>
+            <span>Rare • Carnivore</span>
+          </div>
+          <div class="shop-price">🪙 19,500 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Ceratosaurus&price=19%2C500%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row legendary-row" data-category="giant semi-aquatic crocodilian">
+          <div class="shop-thumb">🐊</div>
+          <div class="shop-info">
+            <strong>Deinosuchus</strong>
+            <span>Legendary • Giant semi-aquatic crocodilian</span>
+          </div>
+          <div class="shop-price rare-text">💎 3 Terranuggets</div>
+          <a class="btn small-btn" href="mutations.html?dino=Deinosuchus&price=3%20Terranuggets">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row rare-row" data-category="carnivore">
+          <div class="shop-thumb">🦖</div>
+          <div class="shop-info">
+            <strong>Dilophosaurus</strong>
+            <span>Rare • Carnivore</span>
+          </div>
+          <div class="shop-price">🪙 16,000 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Dilophosaurus&price=16%2C000%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row epic-row" data-category="tree-climbing ambush predator">
+          <div class="shop-thumb">🌲</div>
+          <div class="shop-info">
+            <strong>Herrerasaurus</strong>
+            <span>Epic • Tree-climbing ambush predator</span>
+          </div>
+          <div class="shop-price">🪙 22,000 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Herrerasaurus&price=22%2C000%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row epic-row" data-category="formerly utahraptor">
+          <div class="shop-thumb">🦅</div>
+          <div class="shop-info">
+            <strong>Omniraptor</strong>
+            <span>Epic • Formerly Utahraptor</span>
+          </div>
+          <div class="shop-price">🪙 23,000 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Omniraptor&price=23%2C000%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row rare-row" data-category="flyer">
+          <div class="shop-thumb">🪽</div>
+          <div class="shop-info">
+            <strong>Pteranodon</strong>
+            <span>Rare • Flyer</span>
+          </div>
+          <div class="shop-price">🪙 20,000 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Pteranodon&price=20%2C000%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row legendary-row" data-category="carnivore">
+          <div class="shop-thumb">🦖</div>
+          <div class="shop-info">
+            <strong>Tyrannosaurus</strong>
+            <span>Legendary • Carnivore</span>
+          </div>
+          <div class="shop-price rare-text">💎 5 Terranuggets</div>
+          <a class="btn small-btn" href="mutations.html?dino=Tyrannosaurus&price=5%20Terranuggets">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row rare-row" data-category="carnivore">
+          <div class="shop-thumb">☠️</div>
+          <div class="shop-info">
+            <strong>Troodon</strong>
+            <span>Rare • Carnivore</span>
+          </div>
+          <div class="shop-price">🪙 17,000 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Troodon&price=17%2C000%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-category-title">Herbivores</div>
+
+        <div class="shop-row epic-row" data-category="tanky brawler">
+          <div class="shop-thumb">🛡️</div>
+          <div class="shop-info">
+            <strong>Diabloceratops</strong>
+            <span>Epic • Tanky brawler</span>
+          </div>
+          <div class="shop-price">🪙 22,000 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Diabloceratops&price=22%2C000%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row common-row" data-category="fast, agile runner">
+          <div class="shop-thumb">💨</div>
+          <div class="shop-info">
+            <strong>Dryosaurus</strong>
+            <span>Common • Fast, agile runner</span>
+          </div>
+          <div class="shop-price">🪙 8,000 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Dryosaurus&price=8%2C000%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row common-row" data-category="small, ranged spitter">
+          <div class="shop-thumb">🎯</div>
+          <div class="shop-info">
+            <strong>Hypsilophodon</strong>
+            <span>Common • Small, ranged spitter</span>
+          </div>
+          <div class="shop-price">🪙 7,500 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Hypsilophodon&price=7%2C500%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row rare-row" data-category="head-butter">
+          <div class="shop-thumb">💥</div>
+          <div class="shop-info">
+            <strong>Pachycephalosaurus</strong>
+            <span>Rare • Head-butter</span>
+          </div>
+          <div class="shop-price">🪙 15,000 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Pachycephalosaurus&price=15%2C000%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row legendary-row" data-category="slow, powerful apex herbivore">
+          <div class="shop-thumb">🦕</div>
+          <div class="shop-info">
+            <strong>Stegosaurus</strong>
+            <span>Legendary • Slow, powerful apex herbivore</span>
+          </div>
+          <div class="shop-price rare-text">💎 4 Terranuggets</div>
+          <a class="btn small-btn" href="mutations.html?dino=Stegosaurus&price=4%20Terranuggets">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row rare-row" data-category="well-rounded brawler">
+          <div class="shop-thumb">🦕</div>
+          <div class="shop-info">
+            <strong>Tenontosaurus</strong>
+            <span>Rare • Well-rounded brawler</span>
+          </div>
+          <div class="shop-price">🪙 16,500 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Tenontosaurus&price=16%2C500%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-category-title">Omnivores</div>
+
+        <div class="shop-row rare-row" data-category="omnivore">
+          <div class="shop-thumb">🪶</div>
+          <div class="shop-info">
+            <strong>Beipiaosaurus</strong>
+            <span>Rare • Omnivore</span>
+          </div>
+          <div class="shop-price">🪙 14,000 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Beipiaosaurus&price=14%2C000%20Terratokens">Choose Mutations</a>
+        </div>
+
+        <div class="shop-row common-row" data-category="fleet-footed scavenger">
+          <div class="shop-thumb">🏃</div>
+          <div class="shop-info">
+            <strong>Gallimimus</strong>
+            <span>Common • Fleet-footed scavenger</span>
+          </div>
+          <div class="shop-price">🪙 9,000 Terratokens</div>
+          <a class="btn small-btn" href="mutations.html?dino=Gallimimus&price=9%2C000%20Terratokens">Choose Mutations</a>
+        </div>
+
+      </div>
+    </section>
+
+    <aside class="shop-side-info">
+      <div class="info-box">
+        <p class="eyebrow">System Notice</p>
+        <h2>Preview Mode</h2>
+        <p>Shop purchases are mockups for now. Real purchases will need login, backend storage, and staff approval tools.</p>
+      </div>
+
+      <div class="info-box">
+        <p class="eyebrow">Currency</p>
+        <h2>How it works</h2>
+        <p><b>Terratokens</b> are the main economy currency. <b>Terranuggets</b> are ultra rare and used for exclusive redeems.</p>
+      </div>
+    </aside>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <h2>Project Apex</h2>
+    <p>The Isle Evrima community built for survival, chaos, and player-driven systems.</p>
+  </div>
+
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="rules.html">Rules</a>
+    <a href="shop.html">Shop</a>
+    <a href="dinomarket.html">DinoMarket</a>
+    <a href="staff.html">Staff</a>
+    <a href="https://discord.gg/KMw4yFjb" target="_blank">Discord</a>
+  </div>
+
+  <p class="footer-copy">© 2026 Project Apex. Built for survival.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

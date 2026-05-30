@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mutations | Project Apex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">
+    <img src="images/projectapex.dark.png" alt="Project Apex Logo">
+    <span>PROJECT <b>APEX</b></span>
+  </a>
+
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="garage.html">Parking</a>
+    <a href="rules.html">Rules</a>
+    <a href="community.html">Community</a>
+    <a href="staff.html">Staff</a>
+    <a href="shop.html">Shop</a>
+    <a href="mutations.html">Mutations</a>
+    <a href="dinomarket.html">DinoMarket</a>
+    <a href="gambling.html">Gambling</a>
+    <a class="discord-link" href="https://discord.gg/KMw4yFjb" target="_blank">Discord</a>
+  </nav>
+</header>
+
+<main class="page">
+
+  <section class="mutations-hero">
+    <p class="eyebrow">Dino Build System</p>
+    <h1>Choose Mutations</h1>
+    <p class="intro">Pick survival, movement, utility, and species-specific mutations before redeeming your dino.</p>
+  </section>
+
+  <section class="mutation-quick-nav">
+    <a href="#survival">Survival</a>
+    <a href="#movement">Movement</a>
+    <a href="#utility">Utility</a>
+    <a href="#carnivore">Carnivore</a>
+    <a href="#herbivore">Herbivore</a>
+    <a href="#hidden">Hidden</a>
+  </section>
+
+  <section class="mutation-builder">
+
+    <aside class="mutation-summary">
+      <p class="eyebrow">Build Preview</p>
+      <h2>Your Dino Setup</h2>
+
+      <label>Dino Type
+        <select id="dinoType">
+          <option>Carnivore</option>
+          <option>Herbivore</option>
+          <option>Omnivore</option>
+        </select>
+      </label>
+
+      <label>Mutation Tier
+        <select id="mutationTier">
+          <option value="4">Standard Dino • 4 Mutation Limit</option>
+          <option value="8">Primed Dino • 8 Mutation Limit</option>
+        </select>
+      </label>
+
+      <div class="mutation-limit-box">
+        <p class="eyebrow">Mutation Rules</p>
+        <strong id="mutationLimitText">Maximum Mutations: 4</strong>
+        <p>Standard dinos can select up to 4 mutations. Primed dinos inherit parent mutations and can select up to 8.</p>
+      </div>
+
+      <label>Selected Dino
+        <input id="selectedDino" placeholder="Example: Triceratops">
+      </label>
+
+      <label>Price
+        <input id="selectedPrice" placeholder="Auto-fills from shop">
+      </label>
+
+      <label>Player Name / Discord
+        <input id="playerName" placeholder="Enter your Discord name">
+      </label>
+
+      <div class="selected-mutations-box">
+        <p class="eyebrow">Selected Mutations</p>
+        <ul id="selectedMutationsList">
+          <li>No mutations selected yet.</li>
+        </ul>
+      </div>
+
+      <button class="btn" id="copyRedeemRequest" type="button">Copy Redeem Request</button>
+      <a class="btn ghost-btn mutation-discord-btn" href="https://discord.gg/KMw4yFjb" target="_blank">Open Discord</a>
+
+      <p class="small">For now, copy your redeem request and paste it into a Discord ticket until bot automation is ready.</p>
+    </aside>
+
+    <section class="mutation-content">
+
+      <div class="mutation-section" id="survival">
+        <p class="eyebrow">Core Survival</p>
+        <h2>Survival Mutations</h2>
+
+        <div class="mutation-grid">
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Cellular Regeneration"><h3>Cellular Regeneration</h3><p>15% faster health recovery.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Efficient Digestion"><h3>Efficient Digestion</h3><p>20% slower food drain.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Sustained Hydration"><h3>Sustained Hydration</h3><p>20% slower thirst drain.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Congenital Hypoalgesia"><h3>Congenital Hypoalgesia</h3><p>15% less damage from larger foes.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Enlarged Meniscus"><h3>Enlarged Meniscus</h3><p>Fall damage hits stamina first.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Epidermal Fibrosis"><h3>Epidermal Fibrosis</h3><p>15% more bleed resistance.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Osteosclerosis"><h3>Osteosclerosis</h3><p>20% resistance to fractures.</p></button>
+        </div>
+      </div>
+
+      <div class="mutation-section" id="movement">
+        <p class="eyebrow">Movement + Environment</p>
+        <h2>Movement Buffs</h2>
+
+        <div class="mutation-grid">
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Hydrodynamic"><h3>Hydrodynamic</h3><p>15% faster swimming.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Hydro-regenerative"><h3>Hydro-regenerative</h3><p>25% faster healing in rain.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Nocturnal"><h3>Nocturnal</h3><p>5% speed/heal boost at night.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Photosynthetic Tissue"><h3>Photosynthetic Tissue</h3><p>5% speed/heal boost in the day.</p></button>
+        </div>
+      </div>
+
+      <div class="mutation-section" id="utility">
+        <p class="eyebrow">Utility</p>
+        <h2>Utility Mutations</h2>
+
+        <div class="mutation-grid">
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Featherweight"><h3>Featherweight</h3><p>Tracks fade 50% faster.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Increased Inspiratory Capacity"><h3>Increased Inspiratory Capacity</h3><p>15% more oxygen.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Infrasound Communication"><h3>Infrasound Communication</h3><p>50% quieter chat volume.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Submerged Optical Retention"><h3>Submerged Optical Retention</h3><p>5% more underwater vision.</p></button>
+          <button type="button" class="mutation-card mutation-choice" data-mutation="Traumatic Thrombosis"><h3>Traumatic Thrombosis</h3><p>Resting prevents bleed death.</p></button>
+        </div>
+      </div>
+
+      <div class="mutation-section" id="carnivore">
+        <p class="eyebrow">Carnivore-Specific</p>
+        <h2>Carnivore Mutations</h2>
+
+        <div class="mutation-grid">
+          <button type="button" class="mutation-card mutation-choice carnivore-card" data-mutation="Accelerated Prey Drive"><h3>Accelerated Prey Drive</h3><p>Increased damage to prey below 35% health.</p></button>
+          <button type="button" class="mutation-card mutation-choice carnivore-card" data-mutation="Gastronomic Regeneration"><h3>Gastronomic Regeneration</h3><p>Eating removes health locks and restores health.</p></button>
+          <button type="button" class="mutation-card mutation-choice carnivore-card" data-mutation="Cannibalism"><h3>Cannibalism</h3><p>Permits eating members of the same species.</p></button>
+        </div>
+      </div>
+
+      <div class="mutation-section" id="herbivore">
+        <p class="eyebrow">Herbivore-Specific</p>
+        <h2>Herbivore Mutations</h2>
+
+        <div class="mutation-grid">
+          <button type="button" class="mutation-card mutation-choice herbivore-card" data-mutation="Barometric Sensitivity"><h3>Barometric Sensitivity</h3><p>Predicts drought or storm events.</p></button>
+          <button type="button" class="mutation-card mutation-choice herbivore-card" data-mutation="Hypervigilance"><h3>Hypervigilance</h3><p>50% camera FOV increase while eating/drinking, with improved audio detection.</p></button>
+          <button type="button" class="mutation-card mutation-choice herbivore-card" data-mutation="Photosynthetic Regeneration"><h3>Photosynthetic Regeneration</h3><p>10% faster stamina recovery in sunlight.</p></button>
+          <button type="button" class="mutation-card mutation-choice herbivore-card" data-mutation="Truculency"><h3>Truculency</h3><p>5% higher chance to dismount latched predators.</p></button>
+          <button type="button" class="mutation-card mutation-choice herbivore-card" data-mutation="Xerocole Adaptation"><h3>Xerocole Adaptation</h3><p>15% more thirst replenishment from plants.</p></button>
+        </div>
+      </div>
+
+      <div class="mutation-section hidden-mutations" id="hidden">
+        <p class="eyebrow">Unlockable</p>
+        <h2>Hidden Mutations</h2>
+
+        <div class="mutation-grid">
+          <button type="button" class="mutation-card mutation-choice hidden-card" data-mutation="Reniculate Kidneys"><h3>Reniculate Kidneys</h3><p>Processes saltwater and removes the fluid deficiency debuff.</p></button>
+          <button type="button" class="mutation-card mutation-choice hidden-card" data-mutation="Prolific Reproduction"><h3>Prolific Reproduction</h3><p>Boosts hatchling health. Female only.</p></button>
+        </div>
+      </div>
+
+    </section>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <h2>Project Apex</h2>
+    <p>The Isle Evrima community built for survival, chaos, and player-driven systems.</p>
+  </div>
+
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="rules.html">Rules</a>
+    <a href="shop.html">Shop</a>
+    <a href="dinomarket.html">DinoMarket</a>
+    <a href="staff.html">Staff</a>
+    <a href="https://discord.gg/KMw4yFjb" target="_blank">Discord</a>
+  </div>
+
+  <p class="footer-copy">© 2026 Project Apex. Built for survival.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
